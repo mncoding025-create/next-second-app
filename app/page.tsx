@@ -8,9 +8,9 @@ export default function Page() {
       <h1>Name : Chakrit Boonchuay</h1>
       <hr />
       <h3>Link to Basic Routing Page</h3>
-      <Link href="/register">[Register Page]</Link><br />
-      <Link href="/products">[Nested Page]</Link><br />
-      <Link href="/member">[Member Page]</Link>
+      <Link href="/register">[หน้า Register Page]</Link><br />
+      <Link href="/products">[หน้า Product Page]</Link><br />
+      <Link href="/member">[หน้า Member Page]</Link>
       
       <hr />
       <h3>Link to Nested Routing Page</h3>
