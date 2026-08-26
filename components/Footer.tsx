@@ -1,3 +1,5 @@
+"use client"
+
 //Short Key for create component : rfc
 import React from 'react'
 
