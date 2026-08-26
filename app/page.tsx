@@ -13,9 +13,9 @@ export default function Page() {
       
       <hr />
       <h3>Link to Nested Routing Page</h3>
-      <Link href="/products/keyboard">[Keyboard Page]</Link>
-      <Link href="/products/mouse">[Mouse Page]</Link>
-      <Link href="/products/notebook/acer">[Acer Notebook Page]</Link>
+      <Link href="/products/keyboard">[Keyboard Page]</Link><br />
+      <Link href="/products/mouse">[Mouse Page]</Link><br />
+      <Link href="/products/notebook/acer">[Acer Notebook Page]</Link><br />
       <Link href="/products/notebook/lenovo">[Lenovo Notebook Page]</Link>
     </div>
   );
